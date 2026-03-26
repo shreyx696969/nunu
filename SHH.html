@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHRIDHI - Authenticity Check</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            background-color: #fcf8f3; /* Light cream background */
+            margin: 0; 
+        }
+        .card { 
+            background: white; 
+            padding: 3rem; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+            text-align: center; 
+            border-top: 5px solid #b35900; /* Deep orange/brown brand accent */
+            max-width: 400px;
+        }
+        .brand-name {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            color: #b35900;
+            margin-bottom: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .success-icon { 
+            background-color: #28a745;
+            color: white;
+            width: 60px;
+            height: 60px;
+            line-height: 60px;
+            border-radius: 50%;
+            font-size: 30px;
+            margin: 0 auto 20px;
+        }
+        h1 { color: #333; font-size: 1.5rem; margin-bottom: 10px; }
+        p { color: #666; line-height: 1.6; }
+        .highlight { color: #28a745; font-weight: bold; }
+        .footer-note { font-size: 0.8rem; color: #999; margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="brand-name">SHRIDHI</div>
+    <div class="success-icon">✓</div>
+    <h1>Authentication Passed</h1>
+    <p>This confirms that your <br><strong>Rudraksh is 100% Genuine</strong>.</p>
+    <p>Thank you for choosing <span class="highlight">SHRIDHI</span> for your spiritual journey.</p>
+    
+    <div class="footer-note">
+        Verified Authentic Product <br>
+        Batch: 2026-SRD
+    </div>
+</div>
+
+<script>
+    // This creates the pop-up message when the page loads
+    window.onload = function() {
+        alert("Verification Successful: Your SHRIDHI Rudraksh is Authentic.");
+    };
+</script>
+
+</body>
+</html>
